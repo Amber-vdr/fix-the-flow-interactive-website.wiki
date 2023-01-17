@@ -1,0 +1,1 @@
+De website staat online door GitHub Pages. Ik heb de laatste paar updates gepusht, dus de website is ook helemaal up-to-date.
