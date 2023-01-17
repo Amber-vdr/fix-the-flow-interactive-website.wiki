@@ -1,0 +1,4 @@
+## ⭐ Code/Design review
+Ik had voor mijn design en schetsen feedback gevraagd bij Nazneen. Nazneen vond mijn wireflow duidelijk, maar vond wel dat een aantal dingen beter geschetst konden worden (de animaties). Ik had vervolgens mijn schetsen ook aan Roelie laten zien en ze was het ermee eens dat de animaties duidelijker geschetst konden worden.
+
+Voor de code/design review kon ik helaas niet bij zijn omdat ik die dag last had van verhoging. Ik heb in de vakantie wel gevraagd aan Roelie of ze mijn code en design kon reviewen en daar issues over kon gaan schrijven. Dit heeft ze vervolgens gedaan en er kwamen 9 issues uit. Deze ga ik zeker nog verwerken. Zelf heb ik ook nog een aantal issues geplaatst over de user test. Ik vind de navigatie niet helemaal soepel lopen en nog niet volledig mobiel vriendelijk.
